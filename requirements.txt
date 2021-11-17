@@ -1,0 +1,16 @@
+# emissions dependencies
+pandas
+numpy
+geopy
+
+# main.py deps
+openpyxl
+matplotlib
+
+# test deps
+pytest
+pytest-cov
+
+# static code analysis tools
+pylint
+mypy
